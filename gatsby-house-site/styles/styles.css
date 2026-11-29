@@ -1,0 +1,274 @@
+/* The Gatsby House Bed & Breakfast: shared stylesheet */
+
+:root {
+  --champagne: #f7f0dc;
+  --linen: #fbf8ef;
+  --emerald: #0f4a3c;
+  --emerald-dark: #0a3329;
+  --gold: #b8943f;
+  --gold-light: #d9bf7a;
+  --ink: #2a2a26;
+  --muted: #5c5a50;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--linen);
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+/* Header */
+header {
+  background: var(--emerald-dark);
+  color: var(--champagne);
+  text-align: center;
+  padding: 2rem 1rem 1.5rem;
+  border-bottom: 4px solid var(--gold);
+}
+header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  letter-spacing: 0.08em;
+  font-weight: normal;
+  color: var(--gold-light);
+}
+header p {
+  margin: 0.4rem 0 0;
+  font-style: italic;
+  letter-spacing: 0.12em;
+}
+
+/* Navigation */
+nav {
+  background: var(--emerald);
+  border-bottom: 2px solid var(--gold);
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+nav a {
+  display: block;
+  padding: 0.85rem 1.2rem;
+  color: var(--champagne);
+  text-decoration: none;
+  letter-spacing: 0.06em;
+}
+nav a:hover,
+nav a:focus {
+  background: var(--emerald-dark);
+  color: var(--gold-light);
+}
+nav a[aria-current="page"] {
+  color: var(--gold-light);
+  border-bottom: 3px solid var(--gold);
+}
+
+/* Main content */
+main {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+h2 {
+  color: var(--emerald);
+  font-weight: normal;
+  font-size: 1.8rem;
+  border-bottom: 1px solid var(--gold-light);
+  padding-bottom: 0.3rem;
+  margin-top: 2.2rem;
+}
+h3 {
+  color: var(--emerald);
+  font-weight: normal;
+  margin: 0.8rem 0 0.3rem;
+}
+a { color: var(--emerald); }
+a:hover, a:focus { color: var(--gold); }
+
+.intro {
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.hero img,
+.contact img,
+main > img.room-image {
+  width: 100%;
+  max-height: 26rem;
+  object-fit: cover;
+  border: 4px solid var(--gold);
+  margin: 1rem 0;
+}
+section > img.room-image {
+  width: 100%;
+  max-height: 24rem;
+  object-fit: cover;
+  border: 4px solid var(--gold);
+  margin: 1rem 0;
+}
+
+/* Feature box */
+.features {
+  background: var(--champagne);
+  border-left: 5px solid var(--gold);
+  padding: 0.5rem 1.5rem 1rem;
+  margin: 2rem 0;
+}
+.features h2 { border-bottom: none; margin-top: 1rem; }
+.features ul { padding-left: 1.2rem; }
+.features li { margin-bottom: 0.4rem; }
+
+/* Room cards */
+.rooms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.room {
+  background: #fff;
+  border: 1px solid var(--gold-light);
+  border-top: 4px solid var(--gold);
+  padding: 1rem 1.2rem 1.2rem;
+}
+.room .room-image {
+  width: calc(100% + 2.4rem);
+  max-width: none;
+  margin: -1rem -1.2rem 0.8rem;
+  height: 13rem;
+  object-fit: cover;
+}
+.rate {
+  font-weight: bold;
+  color: var(--gold);
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+.more { margin: 1rem 0 0; }
+.more a {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  background: var(--emerald);
+  color: var(--champagne);
+  text-decoration: none;
+  letter-spacing: 0.05em;
+}
+.more a:hover,
+.more a:focus {
+  background: var(--gold);
+  color: var(--emerald-dark);
+}
+
+/* Room detail pages */
+.room-detail ul { padding-left: 1.2rem; }
+.room-detail .facts {
+  background: var(--champagne);
+  border-left: 5px solid var(--gold);
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+}
+.room-detail .facts p { margin: 0.3rem 0; }
+
+/* Contact */
+address { font-style: normal; margin: 1rem 0; }
+
+/* Rates table */
+table.rates {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  margin: 1rem 0;
+}
+table.rates caption {
+  text-align: left;
+  font-style: italic;
+  color: var(--muted);
+  padding-bottom: 0.4rem;
+}
+table.rates th,
+table.rates td {
+  border: 1px solid var(--gold-light);
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+}
+table.rates thead th {
+  background: var(--emerald);
+  color: var(--champagne);
+  font-weight: normal;
+  letter-spacing: 0.05em;
+}
+table.rates tbody th { background: var(--champagne); font-weight: bold; }
+
+/* Form */
+form fieldset {
+  border: 1px solid var(--gold-light);
+  background: #fff;
+  margin: 1.2rem 0;
+  padding: 0.8rem 1.2rem 1rem;
+}
+form legend {
+  color: var(--emerald);
+  padding: 0 0.5rem;
+  font-size: 1.1rem;
+}
+form label { display: inline-block; min-width: 9rem; }
+form input[type="radio"] + label,
+form input[type="checkbox"] + label { min-width: 0; }
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="date"],
+form select,
+form textarea {
+  font: inherit;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--gold);
+  background: var(--linen);
+  max-width: 100%;
+}
+form textarea { display: block; margin-top: 0.3rem; width: 100%; max-width: 32rem; }
+button {
+  font: inherit;
+  padding: 0.6rem 1.4rem;
+  border: 0;
+  background: var(--emerald);
+  color: var(--champagne);
+  letter-spacing: 0.06em;
+  cursor: pointer;
+}
+button:hover, button:focus { background: var(--gold); color: var(--emerald-dark); }
+button[type="reset"] { background: transparent; color: var(--emerald); border: 1px solid var(--emerald); }
+
+/* Footer */
+footer {
+  background: var(--emerald-dark);
+  color: var(--champagne);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-top: 4px solid var(--gold);
+  font-size: 0.95rem;
+}
+footer a { color: var(--gold-light); }
+
+/* Small screens */
+@media (max-width: 36rem) {
+  header h1 { font-size: 1.8rem; }
+  nav a { padding: 0.7rem 0.8rem; }
+  form label { display: block; min-width: 0; }
+}
